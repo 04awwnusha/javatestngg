@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="100" parallel="tests" name="Failed suite [Mobile]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="100" parallel="tests" name="AndroidAppTest 1(failed)" verbose="0">
+    <parameter name="version" value=".*"/>
+    <parameter name="device" value="Galaxy.*"/>
+    <parameter name="platform" value="Android"/>
+    <classes>
+      <class name="passcode">
+        <methods>
+          <include name="iOSApp1" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- passcode -->
+    </classes>
+  </test> <!-- AndroidAppTest 1(failed) -->
+</suite> <!-- Failed suite [Mobile] -->

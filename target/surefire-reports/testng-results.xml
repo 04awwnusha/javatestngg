@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-26T16:26:55 IST" name="Mobile" finished-at="2026-02-26T16:31:49 IST" duration-ms="294713">
+    <groups>
+    </groups>
+    <test started-at="2026-02-26T16:26:55 IST" name="AndroidAppTest 1" finished-at="2026-02-26T16:31:49 IST" duration-ms="294713">
+      <class name="passcode">
+        <test-method signature="iOSApp1(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:passcode@2a32de6c]" started-at="2026-02-26T16:26:55 IST" name="iOSApp1" finished-at="2026-02-26T16:31:49 IST" duration-ms="294581" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Galaxy.*]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[.*]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Android]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iOSApp1 -->
+      </class> <!-- passcode -->
+    </test> <!-- AndroidAppTest 1 -->
+  </suite> <!-- Mobile -->
+</testng-results>
