@@ -4,12 +4,13 @@
 
 
     <test name="AndroidAppTest 1">
-        <parameter name="version" value="11"/>
+        <parameter name="version" value=".*"/>
         <parameter name="platform" value="Android"/>
         <parameter name="device" value="Galaxy.*"/>
         <classes>
-            <class name="AndroidApp"/>
+            <class name="passcode"/>
         </classes>
     </test>
+
 
 </suite>

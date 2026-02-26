@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite thread-count="100" name="Mobile" parallel="tests">
-
+<suite name="Mobile" parallel="tests" thread-count="100">
 
     <test name="iOSApp 1">
-        <parameter name="version" value="14"/>
+        <parameter name="version" value="17"/>
         <parameter name="platform" value="iOS"/>
         <parameter name="device" value="iPhone.*"/>
         <classes>
-            <class name="iOSApp"/>
+            <class name="passcode"/>
         </classes>
     </test>
+
+
+
 </suite>
